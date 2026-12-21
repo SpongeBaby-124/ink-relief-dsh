@@ -1,0 +1,61 @@
+{
+  "name": "ink-relief-dsh",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Ink Relief · 墨岚浮山 — Stark 3D Chinese ink-wash (Shuimo) theme for DeepSeek Harness (Web & Desktop): seamless full-bleed scroll, true Gaussian frosted-glass menus & sidebars, 24-frame hand-painted flying cranes, Song-style stationery composer, auto-hide top bar, and live vermilion seal tuner.",
+  "icon": "assets/logo.svg",
+  "author": {
+    "name": "SpongeBaby-124",
+    "url": "https://github.com/SpongeBaby-124"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/SpongeBaby-124/ink-relief-dsh#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SpongeBaby-124/ink-relief-dsh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SpongeBaby-124/ink-relief-dsh/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-theme",
+    "dsh-skin",
+    "chinese-ink-wash",
+    "sumi-e",
+    "shuimo",
+    "glassmorphism",
+    "theme"
+  ],
+  "main": "plugin/index.js",
+  "exports": {
+    ".": "./plugin/index.js",
+    "./client": "./plugin/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "plugin/index.js",
+    "plugin/client.js",
+    "assets/ink-relief-chat.jpg",
+    "assets/ink-cranes-layer.svg",
+    "assets/composer-stationery.webp",
+    "assets/logo.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

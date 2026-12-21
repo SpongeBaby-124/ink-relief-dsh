@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F3F1"/>
+    </linearGradient>
+    <linearGradient id="farInk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5E646B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#DCDEDF" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="deepInk" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D0F12"/>
+      <stop offset="100%" stop-color="#353B42" stop-opacity="0.78"/>
+    </linearGradient>
+    <clipPath id="clipSq">
+      <rect x="26" y="26" width="204" height="204" rx="44"/>
+    </clipPath>
+  </defs>
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="url(#paper)" stroke="#14171A" stroke-opacity="0.32" stroke-width="3"/>
+  <g clip-path="url(#clipSq)">
+    <!-- 远山淡墨 -->
+    <path d="M22 152 L76 96 L118 134 L168 88 L234 146 L234 234 L22 234 Z" fill="url(#farInk)"/>
+    <!-- 近景斧劈焦墨峭壁 -->
+    <path d="M22 184 L64 120 L102 162 L144 138 L194 112 L234 176 L234 234 L22 234 Z" fill="url(#deepInk)"/>
+    <!-- 立体白雾穿腰 -->
+    <ellipse cx="128" cy="184" rx="115" ry="26" fill="#FFFFFF" fill-opacity="0.82"/>
+    <!-- 正朱砂小印 -->
+    <rect x="174" y="56" width="24" height="24" rx="3.5" fill="#B22E28"/>
+    <rect x="179" y="61" width="14" height="14" rx="1" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.88"/>
+    <line x1="186" y1="61" x2="186" y2="75" stroke="#FFFFFF" stroke-width="1.4" stroke-opacity="0.88"/>
+  </g>
+</svg>

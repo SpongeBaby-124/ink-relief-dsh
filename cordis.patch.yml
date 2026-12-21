@@ -1,0 +1,5 @@
+# DeepSeek Harness 插件挂载层：
+# 安装本包后自动向 web profile 注入「墨岚浮山」Host 静态资源路由与浏览器端水墨毛玻璃皮肤。
+- insert:
+    - id: ink-relief-dsh
+      name: ink-relief-dsh
