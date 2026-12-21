@@ -70,7 +70,7 @@ dsh plugin --profile web add ink-relief-dsh
 dsh plugin --profile web add github:SpongeBaby-124/ink-relief-dsh
 ```
 
-> Or download `ink-relief-dsh-1.0.0.tgz` from [Releases](https://github.com/SpongeBaby-124/ink-relief-dsh/releases/latest) and run `dsh plugin --profile web add ./ink-relief-dsh-1.0.0.tgz`.
+> Or download `ink-relief-dsh-1.0.1.tgz` from [Releases](https://github.com/SpongeBaby-124/ink-relief-dsh/releases/latest) and run `dsh plugin --profile web add ./ink-relief-dsh-1.0.1.tgz`.
 
 ### Option 3: Add as a DSH Custom Plugin Index (Format-1)
 

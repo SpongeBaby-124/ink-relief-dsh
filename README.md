@@ -70,7 +70,7 @@ dsh plugin --profile web add ink-relief-dsh
 dsh plugin --profile web add github:SpongeBaby-124/ink-relief-dsh
 ```
 
-> 或从 [Releases](https://github.com/SpongeBaby-124/ink-relief-dsh/releases/latest) 下载 `ink-relief-dsh-1.0.0.tgz` 后离线安装：`dsh plugin --profile web add ./ink-relief-dsh-1.0.0.tgz`。
+> 或从 [Releases](https://github.com/SpongeBaby-124/ink-relief-dsh/releases/latest) 下载 `ink-relief-dsh-1.0.1.tgz` 后离线安装：`dsh plugin --profile web add ./ink-relief-dsh-1.0.1.tgz`。
 
 ### 方式三：添加到 DSH「发现」插件索引（Format-1）
 

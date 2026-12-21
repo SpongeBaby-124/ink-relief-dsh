@@ -1,5 +1,5 @@
 /**
- * Ink Relief · 墨岚浮山 — DeepSeek Harness 浏览器端皮肤插件（v1.0.0 单一无缝画卷 × 真高斯毛玻璃）
+ * Ink Relief · 墨岚浮山 — DeepSeek Harness 浏览器端皮肤插件（v1.0.1 单一无缝画卷 × 真高斯毛玻璃）
  *
  * 架构定型：
  * 1. 全屏唯一无缝画卷（.pI_x6G_frame::before 承载唯一一张完整 ink-relief-chat.jpg + 24 帧飞鹤动画）：
