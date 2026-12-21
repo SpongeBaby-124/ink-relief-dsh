@@ -9,7 +9,7 @@
 简体中文 | [English](./README.en.md) · **姐妹仓库（Google Antigravity 版）**：[`SpongeBaby-124/ink-relief-agy`](https://github.com/SpongeBaby-124/ink-relief-agy)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-14171A.svg)](./LICENSE)
-[![npm](https://img.shields.io/npm/v/ink-relief-dsh?color=B22E28&label=npm)](https://www.npmjs.com/package/ink-relief-dsh)
+[![Release](https://img.shields.io/github/v/release/SpongeBaby-124/ink-relief-dsh?color=B22E28&label=release)](https://github.com/SpongeBaby-124/ink-relief-dsh/releases)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-Web%20%26%20Desktop-14171A.svg)](https://github.com/deepseek-ai/dsh)
 
 <br />
@@ -56,21 +56,15 @@
 
 ## 快速安装
 
-### 方式一：DSH CLI 通过 npm 一行安装（推荐）
-
-```bash
-dsh plugin --profile web add ink-relief-dsh
-```
-
-> 或在 DSH 桌面端 / Web 端界面中打开 **设置 → 插件 → 添加插件**，直接输入 `ink-relief-dsh` 点击安装即可。
-
-### 方式二：从 GitHub 仓库直接安装（纯 JS，无需构建权限）
+### 方式一：从 GitHub 一行直装（推荐 · 纯 JS 零构建权限）
 
 ```bash
 dsh plugin --profile web add github:SpongeBaby-124/ink-relief-dsh
 ```
 
-### 方式三：添加到 DSH「发现」插件索引（Format-1）
+> 或从 [Releases](https://github.com/SpongeBaby-124/ink-relief-dsh/releases/latest) 下载 `ink-relief-dsh-1.0.0.tgz` 后离线安装：`dsh plugin --profile web add ./ink-relief-dsh-1.0.0.tgz`。
+
+### 方式二：添加到 DSH「发现」插件索引（Format-1）
 
 在 DSH 中开启 **插件 → 实验性插件 → 自定义插件索引**，切换到 **发现 → 添加索引源**，粘贴以下地址即可卡片式浏览与一键安装：
 
