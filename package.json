@@ -1,6 +1,6 @@
 {
   "name": "ink-relief-dsh",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Ink Relief · 墨岚浮山 — Stark 3D Chinese ink-wash (Shuimo) theme for DeepSeek Harness (Web & Desktop): seamless full-bleed scroll, true Gaussian frosted-glass menus & sidebars, 24-frame hand-painted flying cranes, Song-style stationery composer, auto-hide top bar, and live vermilion seal tuner.",
   "icon": "assets/logo.svg",
@@ -8,7 +8,7 @@
     "name": "SpongeBaby-124",
     "url": "https://github.com/SpongeBaby-124"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/SpongeBaby-124/ink-relief-dsh#readme",
   "repository": {
     "type": "git",

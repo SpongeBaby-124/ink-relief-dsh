@@ -8,7 +8,7 @@
 
 简体中文 | [English](./README.en.md) · **姐妹仓库（Google Antigravity 版）**：[`SpongeBaby-124/ink-relief-agy`](https://github.com/SpongeBaby-124/ink-relief-agy)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-14171A.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-B22E28.svg)](./LICENSE)
 [![npm](https://img.shields.io/npm/v/ink-relief-dsh?color=B22E28&label=npm)](https://www.npmjs.com/package/ink-relief-dsh)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-Web%20%26%20Desktop-14171A.svg)](https://github.com/deepseek-ai/dsh)
 
@@ -101,5 +101,5 @@ dsh plugin --profile web remove ink-relief-dsh
 
 ## 开源许可与美术说明
 
-- 源代码采用 [MIT License](./LICENSE)。
+- 源代码采用 [MITNC-1.0](./LICENSE)（`MIT + NO CLAUDE License`，自定义 SPDX：`LicenseRef-MITNC-1.0`）。
 - 3D 山水画卷、手绘飞鹤关键帧与宋式幽兰寒梅花笺为 AI 辅助绘制，并经人工构图精修、像素透明去背、头喙模板配准与 OpenCV DIS 双向光流插帧二次制作。

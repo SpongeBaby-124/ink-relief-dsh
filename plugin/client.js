@@ -19,7 +19,7 @@ window.__ModuleLoader__.load({
     const module = { exports: {} };
     const exports = module.exports;
 
-    const VERSION = '1.0.0';
+    const VERSION = '1.0.1';
     const STORAGE_KEY = 'inkReliefThemeSettingsV7';
     const IDS = Object.freeze({
       style: '__ink-relief-style__',
