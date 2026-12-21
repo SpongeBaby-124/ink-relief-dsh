@@ -66,11 +66,9 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1797845336,
+          "publishTimestamp": 1797846099,
           "source": {
-            "type": "git",
-            "url": "https://github.com/SpongeBaby-124/ink-relief-dsh",
-            "commit": "1d5c9cf7f51fd7a394258406a449bd819fd38004"
+            "type": "npm"
           }
         }
       ]

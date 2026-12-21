@@ -9,7 +9,7 @@
 [简体中文](./README.md) | English · **Sister Repo (Google Antigravity)**: [`SpongeBaby-124/ink-relief-agy`](https://github.com/SpongeBaby-124/ink-relief-agy)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-14171A.svg)](./LICENSE)
-[![Release](https://img.shields.io/github/v/release/SpongeBaby-124/ink-relief-dsh?color=B22E28&label=release)](https://github.com/SpongeBaby-124/ink-relief-dsh/releases)
+[![npm](https://img.shields.io/npm/v/ink-relief-dsh?color=B22E28&label=npm)](https://www.npmjs.com/package/ink-relief-dsh)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-Web%20%26%20Desktop-14171A.svg)](https://github.com/deepseek-ai/dsh)
 
 <br />
@@ -56,7 +56,15 @@ Built from 12 monochrome sumi-e keyframes aligned via head/beak template matchin
 
 ## Installation
 
-### Option 1: Install directly from GitHub via DSH CLI (Recommended · No build scripts)
+### Option 1: Install from npm via DSH CLI (Recommended)
+
+```bash
+dsh plugin --profile web add ink-relief-dsh
+```
+
+> Or inside DSH Desktop / Web UI: go to **Settings → Plugins → Add plugin**, enter `ink-relief-dsh`, and click **Install**.
+
+### Option 2: Install directly from GitHub (No build scripts required)
 
 ```bash
 dsh plugin --profile web add github:SpongeBaby-124/ink-relief-dsh
@@ -64,7 +72,7 @@ dsh plugin --profile web add github:SpongeBaby-124/ink-relief-dsh
 
 > Or download `ink-relief-dsh-1.0.0.tgz` from [Releases](https://github.com/SpongeBaby-124/ink-relief-dsh/releases/latest) and run `dsh plugin --profile web add ./ink-relief-dsh-1.0.0.tgz`.
 
-### Option 2: Add as a DSH Custom Plugin Index (Format-1)
+### Option 3: Add as a DSH Custom Plugin Index (Format-1)
 
 Enable **Plugins → Experimental → Custom plugin indexes**, open **Discover → Add index source**, and paste:
 
