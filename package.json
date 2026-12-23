@@ -1,9 +1,9 @@
 {
   "name": "ink-relief-dsh",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "type": "module",
-  "description": "Ink Relief · 墨岚浮山 — Stark 3D Chinese ink-wash (Shuimo) theme for DeepSeek Harness (Web & Desktop): seamless full-bleed scroll, true Gaussian frosted-glass menus & sidebars, 24-frame hand-painted flying cranes, Song-style stationery composer, auto-hide top bar, and live vermilion seal tuner.",
-  "icon": "assets/logo.svg",
+  "description": "Ink Relief · 墨岚琉璃 — Stark 3D Chinese ink-wash (Shuimo) liquid-glass theme for DeepSeek Harness (Web & Desktop): full-bleed split-scroll canvas, zero-color-shift Xuan-paper frosted/liquid glass sidebars & menus, dual-layer optical Song stationery composer, 24-frame hand-painted cranes, anti-overlap text clearance, and live vermilion seal tuner.",
+  "icon": "assets/icon.png",
   "author": {
     "name": "SpongeBaby-124",
     "url": "https://github.com/SpongeBaby-124"
@@ -25,6 +25,7 @@
     "chinese-ink-wash",
     "sumi-e",
     "shuimo",
+    "liquid-glass",
     "glassmorphism",
     "theme"
   ],
@@ -41,11 +42,16 @@
     "assets/ink-relief-chat.jpg",
     "assets/ink-cranes-layer.svg",
     "assets/composer-stationery.webp",
+    "assets/composer-stationery-optical.webp",
+    "assets/icon.png",
     "assets/logo.svg",
     "README.md",
     "README.en.md",
     "LICENSE"
   ],
+  "scripts": {
+    "test": "node --test tests/ink-relief-dsh.test.mjs"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"

@@ -1,8 +1,8 @@
 /**
- * Ink Relief · 墨岚浮山 — DeepSeek Harness Host 端插件
+ * Ink Relief · 墨岚琉璃 — DeepSeek Harness Host 端插件
  *
- * 职责：在本地 Web 服务（及 Electron 桌面端转发层）挂载 `/ink-relief/*` 静态资源前缀，
- * 安全提供 3D 水墨山水底图、24 帧透明飞鹤动画 SVG、宋式花笺 WebP 与方章图标，
+ * 职责：在本地 Web 服务（及 Electron / Tauri 桌面端转发层）挂载 `/ink-relief/*` 静态资源前缀，
+ * 安全提供 3D 水墨山水底图、24 帧透明飞鹤动画 SVG、双层宋式花笺 WebP（视觉原画 + 光学底片）与方章图标，
  * 全程零外部依赖、不修改 DSH 任何一行源码。
  */
 import { readFile } from 'node:fs/promises';
