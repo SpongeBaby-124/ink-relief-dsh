@@ -1,84 +1,93 @@
-{
-  "format": 1,
-  "title": {
-    "en": "Ink Relief Themes",
-    "zh": "墨岚浮山主题索引"
-  },
-  "description": {
-    "en": "Official DeepSeek Harness theme index by SpongeBaby-124.",
-    "zh": "SpongeBaby-124 发布的 DeepSeek Harness 水墨主题官方索引源。"
-  },
-  "metadata": {
-    "categories": {
-      "theme": {
-        "title": {
-          "en": "Themes",
-          "zh": "界面主题"
-        }
-      }
-    },
-    "labels": {
-      "shuimo": {
-        "title": {
-          "en": "Chinese Ink-Wash",
-          "zh": "中国水墨"
-        }
-      },
-      "glassmorphism": {
-        "title": {
-          "en": "Frosted Glass",
-          "zh": "高斯毛玻璃"
-        }
-      },
-      "animated": {
-        "title": {
-          "en": "Animated",
-          "zh": "动态壁纸"
-        }
-      }
-    }
-  },
-  "plugins": [
-    {
-      "name": "ink-relief-dsh",
-      "title": {
-        "en": "Ink Relief (墨岚琉璃)",
-        "zh": "Ink Relief · 墨岚琉璃"
-      },
-      "description": {
-        "en": "Stark 3D Chinese ink-wash liquid-glass theme for Web & Desktop: zero-color-shift Xuan-paper sidebars, dual-layer optical Song stationery composer, 24-frame flying cranes, phase-locked GPU text avoidance, independent dual blur sliders, and full dsh-market theming.",
-        "zh": "极致黑白 3D 中国水墨液态玻璃主题（Web & Windows/macOS 桌面端全兼容）：宣纸不动点零色差双侧边栏、双层光学宋式梅影花笺、24 帧全宽飞鹤动画、0ms 锁相同曲线 GPU 避字、独立双模糊滑块与完整 dsh-market 令牌适配。"
-      },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InBhcGVyIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRjJGM0YxIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJmYXJJbmsiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzVFNjQ2QiIgc3RvcC1vcGFjaXR5PSIwLjcyIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI0RDREVERiIgc3RvcC1vcGFjaXR5PSIwLjEyIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkZWVwSW5rIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwRDBGMTIiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMzUzQjQyIiBzdG9wLW9wYWNpdHk9IjAuNzgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8Y2xpcFBhdGggaWQ9ImNsaXBTcSI+CiAgICAgIDxyZWN0IHg9IjI2IiB5PSIyNiIgd2lkdGg9IjIwNCIgaGVpZ2h0PSIyMDQiIHJ4PSI0NCIvPgogICAgPC9jbGlwUGF0aD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMjYiIHk9IjI2IiB3aWR0aD0iMjA0IiBoZWlnaHQ9IjIwNCIgcng9IjQ0IiBmaWxsPSJ1cmwoI3BhcGVyKSIgc3Ryb2tlPSIjMTQxNzFBIiBzdHJva2Utb3BhY2l0eT0iMC4zMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXBTcSkiPgogICAgPCEtLSDov5zlsbHmt6HloqggLS0+CiAgICA8cGF0aCBkPSJNMjIgMTUyIEw3NiA5NiBMMTE4IDEzNCBMMTY4IDg4IEwyMzQgMTQ2IEwyMzQgMjM0IEwyMiAyMzQgWiIgZmlsbD0idXJsKCNmYXJJbmspIi8+CiAgICA8IS0tIOi/keaZr+aWp+WKiOeEpuWiqOWzreWjgSAtLT4KICAgIDxwYXRoIGQ9Ik0yMiAxODQgTDY0IDEyMCBMMTAyIDE2MiBMMTQ0IDEzOCBMMTk0IDExMiBMMjM0IDE3NiBMMjM0IDIzNCBMMjIgMjM0IFoiIGZpbGw9InVybCgjZGVlcEluaykiLz4KICAgIDwhLS0g56uL5L2T55m96Zu+56m/6IWwIC0tPgogICAgPGVsbGlwc2UgY3g9IjEyOCIgY3k9IjE4NCIgcng9IjExNSIgcnk9IjI2IiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjAuODIiLz4KICAgIDwhLS0g5q2j5pyx56CC5bCP5Y2wIC0tPgogICAgPHJlY3QgeD0iMTc0IiB5PSI1NiIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMy41IiBmaWxsPSIjQjIyRTI4Ii8+CiAgICA8cmVjdCB4PSIxNzkiIHk9IjYxIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHJ4PSIxIiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2Utb3BhY2l0eT0iMC44OCIvPgogICAgPGxpbmUgeDE9IjE4NiIgeTE9IjYxIiB4Mj0iMTg2IiB5Mj0iNzUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1vcGFjaXR5PSIwLjg4Ii8+CiAgPC9nPgo8L3N2Zz4K",
-      "author": "SpongeBaby-124",
-      "homepage": "https://github.com/SpongeBaby-124/ink-relief-dsh#readme",
-      "repository": {
-        "url": "https://github.com/SpongeBaby-124/ink-relief-dsh"
-      },
-      "metadata": {
-        "category": "theme",
-        "labels": [
-          "shuimo",
-          "glassmorphism",
-          "animated"
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.1",
-          "publishTimestamp": 1797851574,
-          "source": {
-            "type": "npm"
-          }
-        },
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1797846099,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ]
-    }
-  ]
+﻿{
+    "format":  1,
+    "title":  {
+                  "en":  "Ink Relief Themes",
+                  "zh":  "墨岚浮山主题索引"
+              },
+    "description":  {
+                        "en":  "Official DeepSeek Harness theme index by SpongeBaby-124.",
+                        "zh":  "SpongeBaby-124 发布的 DeepSeek Harness 水墨主题官方索引源。"
+                    },
+    "metadata":  {
+                     "categories":  {
+                                        "theme":  {
+                                                      "title":  {
+                                                                    "en":  "Themes",
+                                                                    "zh":  "界面主题"
+                                                                }
+                                                  }
+                                    },
+                     "labels":  {
+                                    "shuimo":  {
+                                                   "title":  {
+                                                                 "en":  "Chinese Ink-Wash",
+                                                                 "zh":  "中国水墨"
+                                                             }
+                                               },
+                                    "glassmorphism":  {
+                                                          "title":  {
+                                                                        "en":  "Frosted Glass",
+                                                                        "zh":  "高斯毛玻璃"
+                                                                    }
+                                                      },
+                                    "animated":  {
+                                                     "title":  {
+                                                                   "en":  "Animated",
+                                                                   "zh":  "动态壁纸"
+                                                               }
+                                                 }
+                                }
+                 },
+    "plugins":  [
+                    {
+                        "name":  "ink-relief-dsh",
+                        "title":  {
+                                      "en":  "Ink Relief (墨岚琉璃)",
+                                      "zh":  "Ink Relief · 墨岚琉璃"
+                                  },
+                        "description":  {
+                                            "en":  "Stark 3D Chinese ink-wash liquid-glass theme for Web \u0026 Desktop: zero-color-shift Xuan-paper sidebars, dual-layer optical Song stationery composer, 24-frame flying cranes, phase-locked GPU text avoidance, independent dual blur sliders, and full dsh-market theming.",
+                                            "zh":  "极致黑白 3D 中国水墨液态玻璃主题（Web \u0026 Windows/macOS 桌面端全兼容）：宣纸不动点零色差双侧边栏、双层光学宋式梅影花笺、24 帧全宽飞鹤动画、0ms 锁相同曲线 GPU 避字、独立双模糊滑块与完整 dsh-market 令牌适配。"
+                                        },
+                        "icon":  "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InBhcGVyIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRjJGM0YxIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJmYXJJbmsiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzVFNjQ2QiIgc3RvcC1vcGFjaXR5PSIwLjcyIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI0RDREVERiIgc3RvcC1vcGFjaXR5PSIwLjEyIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJkZWVwSW5rIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwRDBGMTIiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMzUzQjQyIiBzdG9wLW9wYWNpdHk9IjAuNzgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8Y2xpcFBhdGggaWQ9ImNsaXBTcSI+CiAgICAgIDxyZWN0IHg9IjI2IiB5PSIyNiIgd2lkdGg9IjIwNCIgaGVpZ2h0PSIyMDQiIHJ4PSI0NCIvPgogICAgPC9jbGlwUGF0aD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMjYiIHk9IjI2IiB3aWR0aD0iMjA0IiBoZWlnaHQ9IjIwNCIgcng9IjQ0IiBmaWxsPSJ1cmwoI3BhcGVyKSIgc3Ryb2tlPSIjMTQxNzFBIiBzdHJva2Utb3BhY2l0eT0iMC4zMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXBTcSkiPgogICAgPCEtLSDov5zlsbHmt6HloqggLS0+CiAgICA8cGF0aCBkPSJNMjIgMTUyIEw3NiA5NiBMMTE4IDEzNCBMMTY4IDg4IEwyMzQgMTQ2IEwyMzQgMjM0IEwyMiAyMzQgWiIgZmlsbD0idXJsKCNmYXJJbmspIi8+CiAgICA8IS0tIOi/keaZr+aWp+WKiOeEpuWiqOWzreWjgSAtLT4KICAgIDxwYXRoIGQ9Ik0yMiAxODQgTDY0IDEyMCBMMTAyIDE2MiBMMTQ0IDEzOCBMMTk0IDExMiBMMjM0IDE3NiBMMjM0IDIzNCBMMjIgMjM0IFoiIGZpbGw9InVybCgjZGVlcEluaykiLz4KICAgIDwhLS0g56uL5L2T55m96Zu+56m/6IWwIC0tPgogICAgPGVsbGlwc2UgY3g9IjEyOCIgY3k9IjE4NCIgcng9IjExNSIgcnk9IjI2IiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjAuODIiLz4KICAgIDwhLS0g5q2j5pyx56CC5bCP5Y2wIC0tPgogICAgPHJlY3QgeD0iMTc0IiB5PSI1NiIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMy41IiBmaWxsPSIjQjIyRTI4Ii8+CiAgICA8cmVjdCB4PSIxNzkiIHk9IjYxIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHJ4PSIxIiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2Utb3BhY2l0eT0iMC44OCIvPgogICAgPGxpbmUgeDE9IjE4NiIgeTE9IjYxIiB4Mj0iMTg2IiB5Mj0iNzUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1vcGFjaXR5PSIwLjg4Ii8+CiAgPC9nPgo8L3N2Zz4K",
+                        "author":  "SpongeBaby-124",
+                        "homepage":  "https://github.com/SpongeBaby-124/ink-relief-dsh#readme",
+                        "repository":  {
+                                           "url":  "https://github.com/SpongeBaby-124/ink-relief-dsh"
+                                       },
+                        "metadata":  {
+                                         "category":  "theme",
+                                         "labels":  [
+                                                        "shuimo",
+                                                        "glassmorphism",
+                                                        "animated"
+                                                    ]
+                                     },
+                        "versions":  [
+                                         {
+                                             "version":  "1.1.0",
+                                             "publishTimestamp":  1798046249,
+                                             "source":  {
+                                                            "type":  "git",
+                                                            "url":  "https://github.com/SpongeBaby-124/ink-relief-dsh",
+                                                            "commit":  "3b14ae24d5aa2f0ab2d178c763d79a15fbe23055"
+                                                        }
+                                         },
+                                         {
+                                             "version":  "1.0.1",
+                                             "publishTimestamp":  1797851574,
+                                             "source":  {
+                                                            "type":  "npm"
+                                                        }
+                                         },
+                                         {
+                                             "version":  "1.0.0",
+                                             "publishTimestamp":  1797846099,
+                                             "source":  {
+                                                            "type":  "npm"
+                                                        }
+                                         }
+                                     ]
+                    }
+                ]
 }
