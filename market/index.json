@@ -2,7 +2,7 @@
     "format":  1,
     "title":  {
                   "en":  "Ink Relief Themes",
-                  "zh":  "墨岚浮山主题索引"
+                  "zh":  "墨岚琉璃主题索引"
               },
     "description":  {
                         "en":  "Official DeepSeek Harness theme index by SpongeBaby-124.",
@@ -68,9 +68,7 @@
                                              "version":  "1.1.0",
                                              "publishTimestamp":  1798046249,
                                              "source":  {
-                                                            "type":  "git",
-                                                            "url":  "https://github.com/SpongeBaby-124/ink-relief-dsh",
-                                                            "commit":  "3b14ae24d5aa2f0ab2d178c763d79a15fbe23055"
+                                                            "type":  "npm"
                                                         }
                                          },
                                          {
